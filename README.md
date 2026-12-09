@@ -2,6 +2,9 @@
 
 A 3D map of the SkyBlock islands (and the Rift) that opens instead of Hypixel's Fast Travel menu.
 
+![The warp map](screenshots/warp-map.webp)
+![The Rift map](screenshots/rift-map.webp)
+
 - Animated portals and islands that grow when you hover them, with a white outline.
 - Warps always visible, or hide the ones you haven't unlocked.
 - Learns which warps you have unlocked, per profile.
