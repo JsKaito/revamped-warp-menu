@@ -1,0 +1,29 @@
+{
+    "schemaVersion": 1,
+    "id": "revamped_warp_menu",
+    "version": "${version}",
+    "name": "Revamped Warp Menu",
+    "description": "A 3D map of the SkyBlock islands and the Rift in place of Hypixel's Fast Travel menu.",
+    "authors": ["JsKaito"],
+    "license": "LGPL-2.1-only",
+    "icon": "assets/revamped_warp_menu/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            {
+                "adapter": "kotlin",
+                "value": "com.revampedwarp.RevampedWarpMenu"
+            }
+        ]
+    },
+    "mixins": [
+        "revamped_warp_menu.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=${loader_version}",
+        "fabric-api": ">=${fabric_api_version}",
+        "fabric-language-kotlin": ">=1.14.2",
+        "minecraft": "~${minecraft_version}",
+        "java": ">=25"
+    }
+}
