@@ -2,7 +2,7 @@
 
 A revamp for the Hypixel Skyblock map.
 
-![Overworld Map](screenshots/warp-map.webp)
+![Overworld Map](screenshots/overworld-map.webp)
 ![Rift Map](screenshots/rift-map.webp)
 
 - A highly responsive map interface
